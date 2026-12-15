@@ -1,13 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
-  <!-- pure red crab claw: palm, arm, and two pincers with an open mouth -->
-  <path fill="#FF0000" stroke="#FF0000" stroke-width="6" stroke-linejoin="round"
-        d="M70 252 L70 218 C16 192 8 112 58 62 C100 22 170 4 236 22
-           C190 40 160 72 150 112 C182 108 216 120 246 148
-           C230 196 190 228 130 236 L130 252 Z"/>
-  <!-- three white lines that get shorter (sadness marks) -->
-  <g stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" fill="none">
-    <line x1="68"  y1="104" x2="68"  y2="176"/>
-    <line x1="96"  y1="104" x2="96"  y2="150"/>
-    <line x1="124" y1="104" x2="124" y2="126"/>
+  <defs>
+    <linearGradient id="g" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#6B0000"/>
+      <stop offset="1" stop-color="#FF1A1A"/>
+    </linearGradient>
+  </defs>
+  <!-- circle, dark red to bright red -->
+  <circle cx="128" cy="128" r="124" fill="url(#g)"/>
+  <!-- the prompt symbol, mirrored: _< -->
+  <g stroke="#FFFFFF" stroke-width="22" fill="none" stroke-linecap="butt" stroke-linejoin="miter">
+    <polyline points="186,74 130,128 186,182"/>
+    <line x1="48" y1="186" x2="108" y2="186"/>
   </g>
 </svg>
