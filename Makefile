@@ -1,4 +1,4 @@
-.PHONY: all build windows linux test clean
+.PHONY: all build windows linux test clean icon
 all: build
 
 build:
@@ -18,3 +18,7 @@ test:
 
 clean:
 	rm -rf dist badcrab badcrab.exe
+
+# Regenerate the embedded Windows icon/version resources (needs: go install github.com/tc-hib/go-winres@latest)
+icon:
+	cd assets && go-winres make --arch amd64,arm64 --in winres.json --out ../cmd/badcrab/rsrc

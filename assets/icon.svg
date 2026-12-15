@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- pure red crab claw: palm, arm, and two pincers with an open mouth -->
+  <path fill="#FF0000" stroke="#FF0000" stroke-width="6" stroke-linejoin="round"
+        d="M70 252 L70 218 C16 192 8 112 58 62 C100 22 170 4 236 22
+           C190 40 160 72 150 112 C182 108 216 120 246 148
+           C230 196 190 228 130 236 L130 252 Z"/>
+  <!-- three white lines that get shorter (sadness marks) -->
+  <g stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" fill="none">
+    <line x1="68"  y1="104" x2="68"  y2="176"/>
+    <line x1="96"  y1="104" x2="96"  y2="150"/>
+    <line x1="124" y1="104" x2="124" y2="126"/>
+  </g>
+</svg>

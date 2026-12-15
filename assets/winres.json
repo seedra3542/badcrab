@@ -1,0 +1,5 @@
+{
+  "RT_GROUP_ICON": {"APP": {"0000": "icon.png"}},
+  "RT_MANIFEST": {"#1": {"0409": {"identity": {"name": "badcrab"}, "description": "badcrab shell", "minimum-os": "win7", "execution-level": "as invoker", "ui-access": false, "utf8-code-page": true, "ansi-code-page": "utf-8"}}},
+  "RT_VERSION": {"#1": {"0000": {"fixed": {"file_version": "0.1.0.0", "product_version": "0.1.0.0"}, "info": {"0409": {"FileDescription": "badcrab - PowerShell-style shell with Linux commands", "ProductName": "badcrab", "OriginalFilename": "badcrab.exe", "LegalCopyright": ""}}}}}
+}

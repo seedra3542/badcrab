@@ -64,6 +64,21 @@ Operators: `-eq -ne -gt -lt -ge -le -like -match -replace -split -join -f -is
   GitHub zip download). `git` itself passes through to the installed git.
 * `help` lists everything; `help <cmd>` shows usage.
 
+## Opening files with badcrab (Windows)
+
+Right-click a file, then Open with, and choose `badcrab.exe`: `.bc` scripts and
+programs run (the window waits for Enter so you can read the output); any other
+file opens a shell in its folder. To make `.bc` files open with badcrab and
+list it under "Open with", run once:
+
+```
+badcrab --register      # per-user, no admin needed (--unregister to undo)
+```
+
+The icon (a red crab claw with three white sadness lines) lives in `assets/`
+and is embedded in the exe via `cmd/badcrab/rsrc_windows_*.syso`
+(regenerate with `make icon`).
+
 ## Running files
 
 `./x.bc`, `x.bc`, `source x.bc` / `. x.bc` run badcrab scripts (shebang
