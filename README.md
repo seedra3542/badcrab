@@ -75,7 +75,7 @@ list it under "Open with", run once:
 badcrab --register      # per-user, no admin needed (--unregister to undo)
 ```
 
-The icon (a dark-to-bright red circle with a mirrored prompt symbol) lives in `assets/`
+The icon (a dark-to-bright red rounded-square circle with a mirrored prompt symbol) lives in `assets/`
 and is embedded in the exe via `cmd/badcrab/rsrc_windows_*.syso`
 (regenerate with `make icon`).
 
