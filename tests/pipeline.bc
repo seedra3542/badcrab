@@ -1,0 +1,19 @@
+# Object pipeline, files and archives
+mkdir -p work/sub
+echo hello > work/a.txt
+printf 'x%.0s' 1 2 3 4 5 6 7 8 9 10 > work/big.txt
+touch work/sub/empty
+ls work | sort
+ls work | where Length -gt 5 | foreach { $_.Name }
+ls work | sort Length -Descending | select -First 1 -ExpandProperty Name
+find work -type f | sort
+tar czf work.tgz work
+rm -rf work
+tar xzf work.tgz
+cat work/a.txt
+tar tzf work.tgz | sort | head -3
+'{"a":[1,2,3],"b":{"c":"d"}}' | from-json | foreach { $_.b.c }
+@{k = 'v'; n = 2} | to-json -Compress
+1,2,3,4 | measure -Sum -Average | foreach { "$($_.Sum) $($_.Average)" }
+"b","a","c" | sort | first 2
+cp -r work copy; ls copy; rm -rf work copy work.tgz

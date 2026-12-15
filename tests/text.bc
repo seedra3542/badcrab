@@ -1,0 +1,16 @@
+# Linux text tools
+printf 'alice 30 NY\nbob 25 LA\ncarol 35 NY\ndave 41 SF\n' > people.txt
+grep NY people.txt
+grep -c . people.txt
+grep -v NY people.txt | cut -d' ' -f1
+sort -k2 -n people.txt | head -2
+awk '{s += $2} END {printf "avg=%.2f\n", s / NR}' people.txt
+awk '$3 == "NY" {print toupper($1)}' people.txt
+sed 's/NY/New York/; s/LA/Los Angeles/' people.txt | head -3
+sed -n '2,3p' people.txt
+cut -d' ' -f3 people.txt | sort | uniq -c | sort -rn | head -1
+tr 'a-z' 'A-Z' < people.txt | head -1
+wc -l people.txt
+head -n 2 people.txt | tail -n 1
+echo "one two three" | tr ' ' '\n' | sort -r
+seq 1 5 | paste -s -d+

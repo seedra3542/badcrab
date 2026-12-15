@@ -1,0 +1,24 @@
+# Language features: variables, control flow, functions, errors
+$x = 5
+$y = $x * 3 + 1
+echo "x=$x y=$y"
+
+for ($i = 0; $i -lt 3; $i++) { echo "i=$i" }
+foreach ($n in 1..3) { if ($n -eq 2) { continue }; echo "n=$n" }
+
+function fact($n) { if ($n -le 1) { return 1 } else { return $n * (fact ($n - 1)) } }
+echo "5! = $(fact 5)"
+
+$h = @{name = 'crab'; legs = 10}
+echo "$($h.name) has $($h.legs) legs"
+$list = 1..10 | where { $_ % 2 -eq 0 }
+echo "evens: $list ($($list.Count))"
+
+try { throw "oops" } catch { echo "caught: $_" } finally { echo "cleanup" }
+
+switch (3) { 1 { echo one } 3 { echo three } default { echo other } }
+case "hello.txt" in *.txt) echo "text file";; *) echo "other";; esac
+
+n=4; echo $((n * n + 1))
+if [ -z "" ] && [ 3 -gt 2 ]; then echo "tests ok"; fi
+echo ("abc" -replace 'b', 'X') ("A,B,C" -split ',').Count
